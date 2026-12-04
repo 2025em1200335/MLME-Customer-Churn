@@ -1,0 +1,20 @@
+feature,PSI,interpretation
+MonthlyCharges,0.03778477619897534,Limited shift
+TotalCharges,0.017261576512419774,Limited shift
+tenure,0.012750089753889794,Limited shift
+OnlineSecurity,0.01220619496243985,Limited shift
+TechSupport,0.00467455880631694,Limited shift
+OnlineBackup,0.003841057969696017,Limited shift
+MultipleLines,0.0031443230517688306,Limited shift
+DeviceProtection,0.0030242148635906897,Limited shift
+Contract,0.0028882298040416813,Limited shift
+PaperlessBilling,0.0027666584809970785,Limited shift
+InternetService,0.0027560043583624953,Limited shift
+StreamingTV,0.002544326792356096,Limited shift
+StreamingMovies,0.0022099987651920177,Limited shift
+PhoneService,0.0004973773844379779,Limited shift
+Dependents,0.00033760689297658976,Limited shift
+PaymentMethod,0.0002782014014875024,Limited shift
+Partner,0.00020409872539047202,Limited shift
+gender,1.6226873312283087e-06,Limited shift
+SeniorCitizen,0.0,Limited shift

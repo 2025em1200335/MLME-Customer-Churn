@@ -1,0 +1,8 @@
+test,expected_status,actual_status,result
+GET /health,200,200,PASS
+POST /predict valid payload,200,200,PASS
+POST /predict unseen category,200,200,PASS
+POST /predict malformed numeric,422,422,PASS
+Batch inference end-to-end,10 scored rows with valid probabilities,10 rows,PASS
+Synthetic drift experiment generated,PSI report saved,True,PASS
+Input monitoring detects extreme numeric values,At least one numeric range warning,4 warnings,PASS
